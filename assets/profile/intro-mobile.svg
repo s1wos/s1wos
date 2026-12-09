@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="116" viewBox="0 0 360 116" role="img" aria-labelledby="title description">
+  <title id="title">Сергей Сидоров</title>
+  <desc id="description">PHP Backend разработчик</desc>
+  <style>
+    svg { color-scheme: light dark; }
+    .surface { fill: #fcfcfd; stroke: #000; stroke-opacity: .1; }
+    .primary { fill: #1f2328; }
+    .secondary { fill: #505964; }
+    .arrow { color: #505964; stroke: currentColor; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #151b23; stroke: #fff; }
+      .primary { fill: #f0f3f6; }
+      .secondary { fill: #b6c0cb; }
+      .arrow { color: #b6c0cb; }
+    }
+  </style>
+  <rect class="surface" x=".5" y=".5" width="359" height="115" rx="11.5"/>
+  <g font-family="'Segoe UI', system-ui, Arial, sans-serif">
+    <text class="primary" x="20" y="52" font-size="30" font-weight="700" letter-spacing="-.9">Сергей Сидоров</text>
+    <text class="secondary" x="20" y="83" font-size="19" font-weight="500">PHP Backend разработчик</text>
+  </g>
+</svg>
